@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            background-color: rgb(224, 95, 224);
+        }
+
+        .mainContainer{
+            box-sizing: border-box;
+            background-color: white;
+            display: grid;
+            width: 915px;
+            height: 900;
+            gap:5px;
+            margin-left: 350px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+
+        nav{
+            grid-row-start: 1;
+            grid-row-end: 2;
+            grid-column-start: 1;
+            grid-column-end: 5;
+            height: 50px;
+            width: 910px;
+            background-color: aquamarine;
+            background-size: cover; 
+        }
+
+        aside{
+            grid-row-start: 2;
+            grid-row-end: 5;
+            grid-column-start: 1;
+            grid-column-end: 2;
+            height: 700px;
+            width: 200px;
+            background-color: rgb(136, 229, 229);
+            background-size: cover; 
+        }
+
+        main{
+            grid-row-start: 2;
+            grid-row-end: 3;
+            grid-column-start: 2;
+            grid-column-end: 5;
+            height: 250px;
+            width: 705px;
+            background-color: rgb(173, 243, 219);
+            background-size: cover; 
+        }
+
+        .content1{
+            grid-row-start: 3;
+            grid-row-end: 4;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            height: 250px;
+            width: 231px;
+            background-color: rgb(77, 238, 185);
+            background-size: cover; 
+        }
+
+         .content2{
+            grid-row-start: 3;
+            grid-row-end: 4;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            height: 250px;
+            width: 231px;
+            background-color: aquamarine;
+             background-size: cover; 
+        }
+
+        .content3{
+            grid-row-start: 3;
+            grid-row-end: 4;
+            grid-column-start: 4;
+            grid-column-end: 5;
+            height: 250px;
+            width: 229px;
+            background-color: rgb(77, 238, 185);
+            background-size: cover;
+        }
+
+        footer{
+            grid-row-start: 4;
+            grid-row-end: 5;
+            grid-column-start: 2;
+            grid-column-end: 5;
+            height: 190px;
+            width: 705px;
+            background-color: rgb(87, 239, 188);
+            background-size: cover;
+        }
+
+@media (max-width: 768px) {
+  .mainContainer {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  
+  nav,
+  .asider,
+  main,
+  .content1, 
+  .content2, 
+  .content3,
+  .footer {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    height: 100px;
+  }
+}
+
+
+</style>
+</head>
+<body>
+    <div class="mainContainer">
+        <nav>NAVBAR</nav>
+        <aside>SIDEBAR</aside>
+        <main>MAIN</main>
+        
+        <div class="content1">CONTENT 1</div>
+        <div class="content2">CONTENT 1</div>
+        <div class="content3">CONTENT 1</div>
+
+        <footer>FOOTER</footer>
+    </div>
+</body>
+</html>

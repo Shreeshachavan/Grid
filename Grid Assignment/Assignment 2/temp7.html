@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        .mainContainer{
+            box-sizing: border-box;
+            background-color: white;
+            display: grid;
+            width: 800px;
+            height: 500px;
+            gap:5px;
+            margin-left: 350px;
+            margin-top: 50px;
+            text-align: center;
+            font-size: 50px;
+            color: rgb(1, 93, 1);
+        }
+
+
+        Header{
+            grid-row-start: 1;
+            grid-row-end: 2;
+            grid-column-start: 1;
+            grid-column-end: 5;
+            height: 70px;
+            width: 800px;
+            background-size: cover; 
+            border: 2px solid rgb(137, 137, 247);
+        }
+
+        nav{
+            grid-row-start: 2;
+            grid-row-end: 3;
+            grid-column-start: 1;
+            grid-column-end: 5;
+            height: 70px;
+            width: 800px;
+            border: 2px solid rgb(137, 137, 247);
+            background-size: cover; 
+        }
+
+        main{
+            grid-row-start: 3;
+            grid-row-end: 4;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            height: 300px;
+            width: 405px;
+            background-size: cover; 
+            border: 2px solid rgb(137, 137, 247);
+        }
+
+        .content1{
+            grid-row-start: 3;
+            grid-row-end: 4;
+            grid-column-start: 1;
+            grid-column-end: 2s;
+            height: 300px;
+            width: 190px;
+            background-size: cover; 
+            border: 2px solid rgb(137, 137, 247);
+        }
+
+         .content2{
+            grid-row-start: 3;
+            grid-row-end: 4;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            height: 300px;
+            width: 190px;
+            background-size: cover;
+            border: 2px solid rgb(137, 137, 247);
+        }
+
+        footer{
+            grid-row-start: 4;
+            grid-row-end: 5;
+            grid-column-start: 1;
+            grid-column-end: 5;
+            height: 70px;
+            width: 800px;
+            background-size: cover;
+            border: 2px solid rgb(137, 137, 247);
+        }
+    </style>
+</head>
+<body>
+    <div class="mainContainer">
+        <header>Header</header>
+        <nav>Navigation Menu</nav>
+        <main>Main <br>Content</main>
+
+        
+        <div class="content1">Content</div>
+        <div class="content2">Content</div>
+
+        <footer>FOOTER</footer>
+    </div>
+</body>
+</html>

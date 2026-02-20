@@ -1,0 +1,62 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: orange;
+}
+
+.box1 {
+  width: 100px;
+  height: 100px;
+  background: lightblue;
+ 
+}
+
+.box2 {
+  width: 100px;
+  height: 100px;
+  background: purple;
+}
+
+.box3 {
+  width: 100px;
+  height: 100px;
+  background: brown;
+}
+
+.box4 {
+  width: 100px;
+  height: 100px;
+  background: palevioletred;
+
+}
+
+.box5 {
+  width: 100px;
+  height: 100px;
+  background-color: crimson;
+}
+
+.box6 {
+  width: 100px;
+  height: 100px;
+  background: yellowgreen;
+}
+
+.box7 {
+  width: 100px;
+  height: 100px;
+  background: rosybrown;
+  
+}
+
+.box8 {
+  width: 100px;
+  height: 100px;
+ background: red;
+}

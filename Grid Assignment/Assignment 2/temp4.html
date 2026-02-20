@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: #C79A05;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .gallery {
+            position: relative;
+            width: 500px;
+            height: 500px;
+        }
+
+        .circle {
+            position: absolute;
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #C79A05;
+        }
+
+    
+        .top-left {
+            top: 0;
+            left: 0;
+        }
+
+        .top-right {
+            top: 0;
+            right: 0;
+        }
+
+        .center {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .bottom-left {
+            bottom: 0;
+            left: 0;
+        }
+
+        .bottom-right {
+            bottom: 0;
+            right: 0;
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+    <div class="gallery">
+
+        <img src="/assets/dog1.jpg" class="circle top-left">
+
+        <img src="/assets/dog6.jpg" class="circle top-right">
+
+        <img src="/assets/dog7.jpg" class="circle center">
+
+        <img src="/assets/dog8.jpg" class="circle bottom-left">
+
+        <img src="/assets/dog9.jpg" class="circle bottom-right">
+
+
+
+    </div>
+</body>
+
+</html>
